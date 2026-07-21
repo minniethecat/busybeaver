@@ -4,7 +4,7 @@
 
 *Every book memified so far, with its Memes ready for your agent.*
 
-**352 books · 85,002 Memes**
+**376 books · 90,703 Memes**
 
 </div>
 
@@ -14,33 +14,33 @@
 
 | Book | Author | Language | Year | Memes | Wiki |
 | --- | --- | --- | --- | --- | --- |
-| **资治通鉴** (Zizhi Tongjian) | — | — | — | 19,177 | [`kb/tongjian/`](./kb/tongjian/) |
-| **红楼梦** (Dream of the Red Chamber) | — | — | — | 3,897 | [`kb/honglou/`](./kb/honglou/) |
+| **资治通鉴** (Zizhi Tongjian) | 司马光 Sima Guang | 简体中文 | 1084 | 19,177 | [`kb/tongjian/`](./kb/tongjian/) |
+| **红楼梦** (Dream of the Red Chamber) | 曹雪芹 Cao Xueqin | 简体中文 | 1791 | 3,897 | [`kb/honglou/`](./kb/honglou/) |
 | **Jules Verne Collected Works** | Jules Verne | English | various | 1,635 | [`kb/wiki-jules-verne-36/`](./kb/wiki-jules-verne-36/) |
 | **圣经** | Various | 简体中文 | ancient | 1,298 | [`kb/sheng-jing/`](./kb/sheng-jing/) |
 | **The City of God** | Augustine of Hippo | English | 426 | 690 | [`kb/the-city-of-god/`](./kb/the-city-of-god/) |
-| **Common Sense** | — | — | — | 617 | [`kb/common-sense/`](./kb/common-sense/) |
-| **Letters to His Son** | — | — | — | 497 | [`kb/letters-to-his-son/`](./kb/letters-to-his-son/) |
-| **Aesop's Fables** | — | — | — | 479 | [`kb/aesops-fables/`](./kb/aesops-fables/) |
-| **Le Morte d'Arthur** | — | — | — | 453 | [`kb/le-morte-darthur/`](./kb/le-morte-darthur/) |
-| **Olney Hymns** | — | — | — | 453 | [`kb/olney-hymns/`](./kb/olney-hymns/) |
-| **The Picture of Dorian Gray** | — | — | — | 452 | [`kb/the-picture-of-dorian-gray/`](./kb/the-picture-of-dorian-gray/) |
+| **Common Sense** | Baron d'Holbach | English | 1772 | 617 | [`kb/common-sense/`](./kb/common-sense/) |
+| **Letters to His Son** | Lord Chesterfield | English | 1774 | 497 | [`kb/letters-to-his-son/`](./kb/letters-to-his-son/) |
+| **Aesop's Fables** | Aesop | English | 6th cent. BCE | 479 | [`kb/aesops-fables/`](./kb/aesops-fables/) |
+| **Le Morte d'Arthur** | Sir Thomas Malory | English | 1485 | 453 | [`kb/le-morte-darthur/`](./kb/le-morte-darthur/) |
+| **Olney Hymns** | William Cowper & John Newton | English | 1779 | 453 | [`kb/olney-hymns/`](./kb/olney-hymns/) |
+| **The Picture of Dorian Gray** | Oscar Wilde | English | 1890 | 452 | [`kb/the-picture-of-dorian-gray/`](./kb/the-picture-of-dorian-gray/) |
 | **Les Misérables** | Victor Hugo | English | 1862 | 446 | [`kb/les-miserables/`](./kb/les-miserables/) |
-| **Moby-Dick** | — | — | — | 411 | [`kb/moby-dick/`](./kb/moby-dick/) |
+| **Moby-Dick** | Herman Melville | English | 1851 | 411 | [`kb/moby-dick/`](./kb/moby-dick/) |
 | **The Gay Science** | Friedrich Nietzsche | English | 1882 | 399 | [`kb/the-gay-science/`](./kb/the-gay-science/) |
 | **Anna Karenina** | Leo Tolstoy | English | 1877 | 383 | [`kb/anna-karenina/`](./kb/anna-karenina/) |
 | **"Beautiful Thoughts"** | Various | English | 1872 | 372 | [`kb/beautiful-thoughts/`](./kb/beautiful-thoughts/) |
 | **The Story of My Experiments with Truth** | Mahatma Gandhi | English | 1927 | 370 | [`kb/the-story-of-my-experiments-with-truth/`](./kb/the-story-of-my-experiments-with-truth/) |
-| **Industrial Biography** | — | — | — | 353 | [`kb/industrial-biography/`](./kb/industrial-biography/) |
+| **Industrial Biography** | Samuel Smiles | English | 1863 | 353 | [`kb/industrial-biography/`](./kb/industrial-biography/) |
 | **Sailing Alone Around the World** | Joshua Slocum | English | 1900 | 346 | [`kb/sailing-alone-around-the-world/`](./kb/sailing-alone-around-the-world/) |
-| **Metamorphoses** | — | — | — | 344 | [`kb/metamorphoses/`](./kb/metamorphoses/) |
-| **Choice Specimens of American Literature** | — | — | — | 335 | [`kb/choice-specimens-of-american-literature/`](./kb/choice-specimens-of-american-literature/) |
-| **Daniel Deronda** | — | — | — | 331 | [`kb/daniel-deronda/`](./kb/daniel-deronda/) |
-| **Dombey and Son** | — | — | — | 331 | [`kb/dombey-and-son/`](./kb/dombey-and-son/) |
-| **A Popular History of Ireland** | — | — | — | 324 | [`kb/a-popular-history-of-ireland/`](./kb/a-popular-history-of-ireland/) |
+| **Metamorphoses** | Ovid | English | 8 CE | 344 | [`kb/metamorphoses/`](./kb/metamorphoses/) |
+| **Choice Specimens of American Literature** | Various (anthology) | English | 1871 | 335 | [`kb/choice-specimens-of-american-literature/`](./kb/choice-specimens-of-american-literature/) |
+| **Daniel Deronda** | George Eliot | English | 1876 | 331 | [`kb/daniel-deronda/`](./kb/daniel-deronda/) |
+| **Dombey and Son** | Charles Dickens | English | 1848 | 331 | [`kb/dombey-and-son/`](./kb/dombey-and-son/) |
+| **A Popular History of Ireland** | Thomas D'Arcy McGee | English | 1863 | 324 | [`kb/a-popular-history-of-ireland/`](./kb/a-popular-history-of-ireland/) |
 | **Songs of the Cattle Trail and Cow Camp** | John A. Lomax | English | 1919 | 321 | [`kb/songs-of-the-cattle-trail-and-cow-camp/`](./kb/songs-of-the-cattle-trail-and-cow-camp/) |
-| **Alarms and Discursions** | — | — | — | 314 | [`kb/alarms-and-discursions/`](./kb/alarms-and-discursions/) |
-| **The Philosophical Works of Descartes** | — | — | — | 307 | [`kb/philosophical-works/`](./kb/philosophical-works/) |
+| **Alarms and Discursions** | G. K. Chesterton | English | 1910 | 314 | [`kb/alarms-and-discursions/`](./kb/alarms-and-discursions/) |
+| **The Philosophical Works of Descartes** | René Descartes | English | 1637–1649 | 307 | [`kb/philosophical-works/`](./kb/philosophical-works/) |
 | **Adam’s Breed** | Radclyffe Hall | English | 1923 | 303 | [`kb/adam-s-breed/`](./kb/adam-s-breed/) |
 | **A Selection from the Discourses of Epictetus with the Encheiridion** | Epictetus / George Long (tr.) | English | 1877 | 301 | [`kb/a-selection-from-the-discourses-of-epictetus-with-the-encheiridion/`](./kb/a-selection-from-the-discourses-of-epictetus-with-the-encheiridion/) |
 | **Babbitt** | Sinclair Lewis | English | 1922 | 299 | [`kb/babbitt/`](./kb/babbitt/) |
@@ -209,7 +209,7 @@
 | **A Girl of the Limberlost** | Gene Stratton-Porter | English | 1909 | 150 | [`kb/a-girl-of-the-limberlost/`](./kb/a-girl-of-the-limberlost/) |
 | **Memoirs of a Foxhunting Man** | Siegfried Sassoon | English | 1928 | 150 | [`kb/memoirs-of-a-foxhunting-man/`](./kb/memoirs-of-a-foxhunting-man/) |
 | **Timon of Athens** | William Shakespeare | English | 1605 | 150 | [`kb/timon-of-athens/`](./kb/timon-of-athens/) |
-| **A Vindication of the Rights of Woman** | — | — | — | 149 | [`kb/a-vindication-of-the-rights-of-woman/`](./kb/a-vindication-of-the-rights-of-woman/) |
+| **A Vindication of the Rights of Woman** | Mary Wollstonecraft | English | 1792 | 149 | [`kb/a-vindication-of-the-rights-of-woman/`](./kb/a-vindication-of-the-rights-of-woman/) |
 | **Futility** | William Gerhardie | English | 1922 | 149 | [`kb/futility/`](./kb/futility/) |
 | **Growth of the Soil** | Knut Hamsun | English | 1917 | 149 | [`kb/growth-of-the-soil/`](./kb/growth-of-the-soil/) |
 | **君主论** | Niccolò Machiavelli | 简体中文 | 1532 | 149 | [`kb/jun-zhu-lun/`](./kb/jun-zhu-lun/) |
